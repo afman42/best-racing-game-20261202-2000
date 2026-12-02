@@ -1,3 +1,12 @@
+/*
+ * SOLSTICE GP is the coastal racing entry delivered by this program.
+ * Its Canvas circuit carries six cars through a three-lap seaside sprint.
+ * Steering, drift and boost give the player control over each timed run.
+ * The static game includes its own drawn scenery and gesture-started sound.
+ * Three captured scenes show the starting screen, racing and final results.
+ * This entrypoint packages those assets and asks buildDossier to describe them.
+ * The entry name below identifies the submission without altering its output.
+ */
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -18,6 +27,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
+
+export const ENTRY_NAME = 'SOLSTICE GP';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
